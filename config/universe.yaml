@@ -1,0 +1,10 @@
+filters:
+  exclude_st: true
+  exclude_delisted: true
+  min_listing_days: 120
+  min_avg_amount_20d: 50000000
+  exclude_bj: true
+  min_price: 2.0
+  max_price: 300.0
+  industry_blacklist:
+    - ST板块

@@ -1,0 +1,19 @@
+services:
+  timescaledb:
+    image: timescale/timescaledb:latest-pg16
+    container_name: smart-stock-timescaledb
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: smart_stock
+      POSTGRES_USER: smart_stock
+      POSTGRES_PASSWORD: ${SMART_STOCK_DB_PASSWORD:?set SMART_STOCK_DB_PASSWORD in .env}
+      TZ: Asia/Shanghai
+    ports:
+      - "15432:5432"
+    volumes:
+      - /data/automation/code/personal/Smart_Stock/postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U smart_stock -d smart_stock"]
+      interval: 10s
+      timeout: 5s
+      retries: 5

@@ -1,0 +1,3 @@
+﻿trade_date,ts_code,name,industry,market,close,pct_chg,buy_probability,decision,reason,MA5,MA10,MA20,MA60,MACD,RSI14,BOLL_UPPER,BOLL_MID,K,D,J,close_vs_ma5_pct,close_vs_ma20_pct,amount_ratio_vs_20d,amount,volume,source
+20260527,000001.SZ,平安银行,银行,主板,14.41,0.4881450488145145,58,观察/小仓,弱于MA20、贴近MA5、MA20上方不远、RSI偏低、BOLL中轨上方,14.41,14.41,14.41,14.41,0.0,0.0,14.41,14.41,50.0,50.0,50.0,0.0,0.0,1.0,34439900.0,2390000.0,mock
+20260527,600519.SH,贵州茅台,白酒,主板,14.41,0.4881450488145145,58,观察/小仓,弱于MA20、贴近MA5、MA20上方不远、RSI偏低、BOLL中轨上方,14.41,14.41,14.41,14.41,0.0,0.0,14.41,14.41,50.0,50.0,50.0,0.0,0.0,1.0,34439900.0,2390000.0,mock

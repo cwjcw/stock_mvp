@@ -1,0 +1,8 @@
+server:
+  host: 0.0.0.0
+  port: 18080
+mock_qmt: true
+ubuntu_api_base_url: http://192.168.1.249:18000
+push_interval_seconds: 3
+heartbeat_interval_seconds: 10
+account_id: ""

@@ -1,0 +1,19 @@
+app:
+  name: stock
+  timezone: Asia/Shanghai
+  mock_mode: true
+  dry_run: true
+
+paths:
+  raw: data/raw
+  warehouse: data/warehouse
+  cache: data/cache
+  logs: logs
+
+api:
+  host: 0.0.0.0
+  port: 8000
+
+qmt:
+  heartbeat_ttl_seconds: 30
+  quote_ttl_seconds: 120
